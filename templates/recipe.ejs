@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <title><%= name %></title>
+        <link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@300&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="/css/style.css">
+    </head>
+
+    <body>
+        <h1><%= name %></h1>
+        <a href="/">Home</a> | <a href="/saved">My Saved Recipes</a>
+        <hr>
+
+        <img src="<%= image %>" alt="<%= name %>" width="300">
+
+        <h2>Ingredients</h2>
+        <ul>
+            <%- ingredients %>
+        </ul>
+
+        <h2>Instructions</h2>
+        <p><%= instructions %></p>
+
+        <h2>Save this recipe</h2>
+        <form action="/saved/<%= id %>" method="post">
+            Notes:<br>
+            <textarea name="notes" rows="4" cols="40"></textarea><br>
+            <input type="submit" value="Save">
+        </form>
+    </body>
+</html>

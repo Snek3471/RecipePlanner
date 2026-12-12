@@ -1,0 +1,27 @@
+body {
+    font-family: Ubuntu;
+    background-color: silver;
+    color: black;
+    font-size: 18px;
+}
+
+h1 {
+    color: maroon;
+    font-size: 36px;
+}
+
+h2 {
+    color: purple;
+}
+
+a {
+    color: blue;
+}
+
+table {
+    background-color: white;
+}
+
+td, th {
+    padding: 5px;
+}
